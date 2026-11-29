@@ -109,18 +109,30 @@
  AFG_BUK_dynasty_name:9 "Dynastie Darwazi"
 
 ### Country Names ###
- AFG:9 "République d'Afghanistan"
+ AFG:0 "Afghanistan"
  AFG_ADJ: "Afghan"
- AFG_DEF:9 "la République d'Afghanistan"
- AFG_authoritarian_democrat_DEF:9 "l'État Républicain d'Afghanistan"
- AFG_paternal_autocrat_DEF:9 "l'État Républicain d'Afghanistan"
- AFG_national_populist_DEF:9 "l'État Républicain d'Afghanistan"
+ AFG_DEF:0 "Afghanistan"
+
  AFG_totalist:9 "République Socialiste d'Afghanistan"
  AFG_totalist_DEF:9 "la République Socialiste d'Afghanistan"
  AFG_syndicalist:9 "$AFG_totalist$"
  AFG_syndicalist_DEF:9 "$AFG_totalist_DEF$"
  AFG_radical_socialist:9 "$AFG_totalist$"
  AFG_radical_socialist_DEF:9 "$AFG_totalist_DEF$"
+ AFG_social_democrat:0 "République d'Afghanistan"
+ AFG_social_democrat_DEF:0 "l'État Républicain d'Afghanistan"
+ AFG_social_liberal:9 "$AFG_social_democrat$"
+ AFG_social_liberal_DEF:9 "$AFG_social_democrat_DEF$"
+ AFG_market_liberal:9 "$AFG_social_democrat$"
+ AFG_market_liberal_DEF:9 "$AFG_social_democrat_DEF$"
+ AFG_social_conservative:9 "$AFG_social_democrat$"
+ AFG_social_conservative_DEF:9 "$AFG_social_democrat_DEF$"
+ AFG_authoritarian_democrat:9 "$AFG_social_democrat$"
+ AFG_authoritarian_democrat_DEF:9 "$AFG_social_democrat_DEF$"
+ AFG_paternal_autocrat:9 "$AFG_social_democrat$"
+ AFG_paternal_autocrat_DEF:9 "$AFG_social_democrat_DEF$"
+ AFG_national_populist:9 "$AFG_social_democrat$"
+ AFG_national_populist_DEF:9 "$AFG_social_democrat_DEF$"
 
  AFG_aryana:9 "République d'Aryana"
  AFG_aryana_ADJ:9 "Aryen"
@@ -353,7 +365,9 @@
  AFG_received_support_from_backer_flag:9 "[FROM.GetNameDef] a choisi de nous envoyer du soutien."
  AFG_reaching_out_to_backer_flag:9 "A récemment négocié avec [FROM.GetNameDef]."
  AFG_backer_faction_blocked_tt:9 "§Y[ROOT.GetNameWithFlag]§! n'a §Rpas§! gagné trop d'influence de son bienfaiteur lors de la §YGuerre civile afghane§!"
- AFG_backer_faction_only_tt:9 "§Y[ROOT.GetNameWithFlag]§! a accumulé trop d'influence de §Y[FROM.GetNameDef]§! lors de la §YGuerre civile afghane§!"
+ AFG_backer_faction_only:9 "§Y[ROOT.GetNameWithFlag]§! gained too much influence from"
+ AFG_amanullah_backer_only_tt:9 "$AFG_backer_faction_only$ §Y[?AFG_amanullah_backer.GetNameDef]§! in the §YAfghan Civil War§!"
+ AFG_nadir_backer_only_tt:9 "$AFG_backer_faction_only$ §Y[?AFG_nadir_backer.GetNameDef]§! in the §YAfghan Civil War§!"
 
  AFG_civil_war_nadir_attack_tt:9 "Les forces loyales à §zNadir§! vont lancer une attaque."
  AFG_civil_war_amanullah_attack_tt:9 "Les forces loyales à §fAmanullah§! vont lancer une attaque."
@@ -436,6 +450,7 @@
  AFG_champion_of_islam_khiva_tt:9 "§YChaque état de Khiva§! : est possédé par §Y[AFG.GetNameDef]§! ou notre vassal"
  AFG_champion_of_islam_turkestan_tt:9 "§YChaque état du Turkestan§! : est possédé par §Y[AFG.GetNameDef]§! ou notre vassal"
  AFG_champion_of_islam_kazakhstan_tt:9 "§YChaque état du Kazakhstan§! : est possédé par §Y[AFG.GetNameDef]§! ou notre vassal"
+ AFG_war_on_our_own_terms_tt:9 "§CThe selected spirit will be removed if a faction is joined.§!"
 
  AFG_aia_india_negotiations_over_flag:9 "La priorité §Y$AFG_detente_with_india$§! a été complétée et les négociations se sont conclues."
  AFG_aia_india_negotiations_failed_flag:9 "Les négociations sur [442.GetName] ont échoué."
@@ -444,6 +459,7 @@
 
  AFG_india_war_tracker_flag:9 "The war against India began:"
  AFG_india_war_only_one_government_tt:9 "There is a single Indian government remaining."
+ AFG_india_war_return_states_tt:9 "§RWe will return all non-claimed Indian states if a deal is reached.§!"
  AFG_russia_war_tracker_flag:9 "The war against Russia began:"
  AFG_enemy_lost_flag:9 "Has surrendered to the [AFG.GetAdjective]s."
 
@@ -847,6 +863,9 @@
 
  AFG_conscription_exemptions_granted:0 "Exemption de la Conscription Accordées"
  AFG_conscription_exemptions_granted_desc:9 "La prise de contrôle de la région de [443.Getname] par [AFG.GetNameDef] était principalement motivée par la volonté d'accéder au littoral, sans se soucier guère des habitants de la région. En réponse aux protestations des habitants locaux, l'État [AFG.GetAdjective] a décidé d'exempter cette région de la conscription, ce qui reflète les priorités du gouvernement pour cette zone."
+
+ AFG_slaying_giants:9 "Slaying Giants"
+ AFG_slaying_giants_desc:9 "Believing that none would realistically come to its aid, [ROOT.GetNameDef] has decided to focus on securing what it believes to be its rightful territory without outside support. Significant efforts are being directed to ensure that even at its great disadvantage, it might still triumph as the underdog."
 
  AFG_remove_pashtunistan_reformist_modifier_decision:9 "[AFG_remove_pashtunistan_reformist_decision_text]"
  AFG_remove_pashtunistan_traditionalist_modifier_decision:9 "[AFG_remove_pashtunistan_traditionalist_decision_text]"
@@ -1252,8 +1271,8 @@
  AFG_assurances_to_afghan_minorities_desc:9 "Pendant trop longtemps, l'Afghanistan s'est appuyé sur la répression des cultures et des peuples locaux, sous l'emprise tantôt de l'autorité royale, tantôt du nationalisme pachtoune. Pour bâtir un nouvel Afghanistan, nous devons faire tout ce qui est en notre pouvoir pour que ce pays soit ouvert à tous, sans distinction de tribu, de langue ou de culture."
  AFG_establish_a_universal_schooling_system:9 "Établir un Système d'Écoles Universel"
  AFG_establish_a_universal_schooling_system_desc:9 "Pour beaucoup d'Afghans, l'éducation est un privilège plutôt qu'un droit fondamental accessible à tous. On ne peut guère s'attendre à ce que ceux qui en sont privés parviennent à s'élever au-dessus de leur condition modeste ; ils se contenteront d'accepter la médiocrité et les injustices de leur vie. Un système éducatif national, accessible à tous les Afghans quelle que soit leur condition sociale, doit donc figurer parmi les priorités absolues du gouvernement."
- AFG_adaption_of_the_frontiers_systems:9 "Adoption des Systèmes de la Frontière"
- AFG_adaption_of_the_frontiers_systems_desc:9 "L'expérience démocratique de la Frontière a donné naissance à un écosystème politique au sein du royaume, où le droit de vote ne faisait aucun doute, où la pluralité était la norme et où la liberté régnait dans les rues. C'était véritablement un exemple éclatant de ce que l'Afghanistan pourrait devenir. Nous devons faire tout notre possible pour adapter au reste du pays les lois, les pratiques et les systèmes électoraux que la Frontière a mis en place."
+ AFG_adaptation_of_the_frontiers_systems:9 "Adaptation of the Frontier's Systems"
+ AFG_adaptation_of_the_frontiers_systems_desc:0 "L'expérience démocratique de la Frontière a donné naissance à un écosystème politique au sein du royaume, où le droit de vote ne faisait aucun doute, où la pluralité était la norme et où la liberté régnait dans les rues. C'était véritablement un exemple éclatant de ce que l'Afghanistan pourrait devenir. Nous devons faire tout notre possible pour adapter au reste du pays les lois, les pratiques et les systèmes électoraux que la Frontière a mis en place."
  AFG_nurture_afghan_democracy:9 "Cultiver la Démocratie Afghane"
  AFG_nurture_afghan_democracy_desc:9 "Des siècles de régime autocratique ont été balayés en un clin d’œil ; l’Afghanistan a besoin de se reconstruire, sous peine de retomber dans l’autoritarisme. Il est toutefois possible de garantir que l’Afghanistan reste démocratique sans nuire à notre propre démocratie : pluralisons le système politique, donnons à notre peuple la chance de se gouverner lui-même et renforçons-nous face à ceux qui prétendent qu’il en est incapable."
  AFG_the_fight_against_feuds:9 "La Lutte Contre les Querelles"
@@ -1312,6 +1331,8 @@
  AFG_detente_with_india_desc:9 "La violence n’a jamais été la solution, un principe auquel l’AIA et une grande partie du peuple indien restent fermement attachés, malgré les fautes de nos prédécesseurs qui ont défini notre relation à travers elle. Il est désormais temps de tendre la main aux Indiens et de résoudre pacifiquement nos différends persistants avec eux, en recherchant l’harmonie et la reconnaissance de l’unité pachtoune durable, et en dissipant toute idée persistante de reconquête irrédentiste de la Frontière."
  AFG_liberating_the_colonised_pashtuns:9 "Libérer les Pachtounes Colonisés"
  AFG_liberating_the_colonised_pashtuns_desc:9 "Nos efforts pour ramener nos frères et sœurs pachtounes au sein de notre nation ne sont pas encore achevés : à l’est et au sud, bon nombre de nos compatriotes pachtounes, notamment les Baloutches, subissent l’oppression indienne. Au nord, d’anciennes terres afghanes restent séparées de nous, après nous avoir été volées dans le cadre du Grand Jeu russo-britannique, et même à l’ouest, d’autres Pachtounes croupissent sous la domination [PER.GetAdjective]. Il est de notre devoir de veiller à leur libération !"
+ AFG_war_on_our_own_terms:9 "War on Our Own Terms"
+ AFG_war_on_our_own_terms_desc:9 "It may be foolish to attempt to liberate our lands from the giants around us without the backing of a great power or two, yet we are left with little choice as they are too busy bickering amongst themselves. Skill is however all that it takes to fell a giant, and the [ROOT.GetAdjective] people are such Davids."
  AFG_the_conquest_of_karachi:9 "La Conquête de Karachi"
  AFG_the_conquest_of_karachi_desc:9 "Pour la première fois de l'histoire, l'Afghanistan n'est plus une nation enclavée. Notre acquisition de Karachi nous a donné une ville portuaire, et ainsi des bénéfices innombrables. Nous devons faire ce qu'il faut pour intégrer ces territoires dans notre nation, et nous assurer un lien avec l'océan pour les siècles à venir !"
  AFG_lay_the_first_brick:9 "Poser la Première Pierre"
@@ -1872,7 +1893,11 @@
  afghanistan_events.456.t:9 "Those Left Standing"
  afghanistan_events.456.d:9 "Leadership of Afghanistan has been nothing short of a game of musical chairs over the last few months. Amanullah, then Nadir, then Momand, and now Popalzai is the man in the high chair tasked with successfully keeping it away from the reactionaries now that men with greater ideals have earned their shot at uplifting the nation. It is very important that we act as fast as we can, for schemers such as the Mojadidi family and the exiled royals eye [AFG.Capital.GetCapitalVictoryPointName] like predators waiting for their prey to fall asleep.\n\nGhaffar Khan and Khan Sahib are the most well known men on our side of the equation, and perhaps the most stabilising choice to form a proper government with. Handing them the reins of power shall still place Afghanistan in the capable leadership of men whose vision of Afghanistan is not entirely alien or far off from Popalzai's own dreams. Alternatively however, if we had a foreign benefactor to support us, perhaps Popalzai could finally see the chance to transform Afghanistan into a socialist republic, loyal to Allah and to the principles of Islam, and untainted and untethered by the crooked whims of reactionary Mullahs."
  afghanistan_events.456.a:9 "The Khans are the only legitimate power left in Afghanistan."
- afghanistan_events.456.b:9 "Perhaps [AFG_potential_socialist_overlord.GetNameDef] would help set up a socialist state."
+ afghanistan_events.456.b:9 "We need look no further than [HND.GetNameDef]."
+ afghanistan_events.456.c:9 "[RUS.GetNameDefCap] is the obvious choice of benefactor."
+ afghanistan_events.456.e:9 "Our brothers in [PER.GetNameDef] shall aid us."
+ afghanistan_events.456.f:9 "[CHN.GetNameDefCap] seems destined to lead eastern socialism."
+ afghanistan_events.456.g:9 "We must turn to [INT.GetNameDef] to lead the way."
 
  afghanistan_events.457.t:9 "An Appeal by Afghan Socialists"
  afghanistan_events.457.d:9 "An interesting situation previously thought impossible has occurred in Afghanistan. The seemingly never-ending chaos they have been experiencing may perhaps finally be at an end, with socialist militants led by Abdur Rahim Popalzai being the latest force to take control of [AFG.Capital.GetCapitalVictoryPointName]. Although supposedly loyal to the moderate regional government in Afghanistan's Frontier region, Popalzai has reached out to our government rather than handing power over to his allies.\n\nIn his appeal, the man known as the \"Marxist Maulana\" has requested our aid in establishing a socialist government, following his party's brand of Islamic Socialism. In order to undertake such a monumental effort in such a backwards nation, he needs plenty of support, and being acutely aware of this he has approached us with urgent requests for aid and support to sustain and entrench his regime. This is a rather excellent opportunity to extend and deepen our influence in the region, but it is also a question of whether or not Afghanistan may be more practical as a neutral buffer state against the other powers on their border."
@@ -1886,6 +1911,7 @@
  afghanistan_events.459.t:9 "[FROM.GetNameDefCap] Refuses to Aid Us"
  afghanistan_events.459.d:9 "Tragically, [FROM.GetNameDef] doesn't see the value in helping us set up a socialist government in Afghanistan and seeing to the liberation of Muslim workers and peasants from capitalist tyranny. Alas, without the proper support, there's no chance we'd last longer than the previous rulers to inherit [AFG.Capital.GetCapitalVictoryPointName] after the fall of Amanullah.\n\nBeing as Ghaffar Khan already seems to expect us to hand over the reins of power, and he is certainly a more widely appealing and popular leader than Popalzai is, the Marxist Maulana has begun making preparations for an orderly transfer of power."
  afghanistan_events.459.a:9 "Let us turn power over to the Khans then."
+ afghanistan_events.459.b:9 "We shall turn to [AFG_potential_socialist_overlord.GetNameDef] for aid instead."
 
  afghanistan_events.460.t:9 "Founding the People's Party"
  afghanistan_events.460.d:9 "It seems that at last the marshal has enforced his grip over all of Afghanistan, with his PM having worked over the past weeks to lay out the foundations for the new Azadist government.\n\nThe time for rule through military might alone is quickly coming to an end, and as such plans to reform the Azadist powerbase into a more civilian focused political party have been put into place. Rather than simply ruling with the army's iron fist, the nation shall be governed by the People's Party, who shall truly represent the will of every Pashtun, whether at home or languishing under foreign occupation."
@@ -2785,6 +2811,12 @@
  afghanistan_foreign_policy_events.24.d:9 "Despite the overwhelming strength and might of our men, it seems our foe has not yet been deterred. They have chosen to continue to fight, a choice that will soon spell their doom."
  afghanistan_foreign_policy_events.24.a:9 "I hear Moscow is nice this time of year, perhaps we'll visit..."
 
+ afghanistan_foreign_policy_events.25.t:9 "Defending Against the Onslaught"
+ afghanistan_foreign_policy_events.25.d:9 "Reclaiming our rightful lands from the occupiers around us would be a hard task even with allies to back us, going alone might as well be impossible. Yet it is that impossible situation we now find ourselves in, with there being little faith in the great powers being willing or able to even send troops to our aid in our isolated position. It is obvious we will need to specialise our efforts to get the edge, but exactly how is the question."
+ afghanistan_foreign_policy_events.25.a:9 "We will show them the folly of fighting back!"
+ afghanistan_foreign_policy_events.25.b:9 "War must be won on the home front, focus on gun production."
+ afghanistan_foreign_policy_events.25.c:9 "We must squeeze out every last resource we can."
+
 ### Pathing events ###
  afghanistan_events.9000.t:0 "Choix du chemin de l'IA"
  afghanistan_events.9000.d:9 "Ceci est la manière dont l'IA choisit quel dirigeant gagne la Guerre Civile Afghane"
@@ -2833,7 +2865,7 @@
  AFG_inayatullah_khan_leader_desc:9 "§YBorn:§! §LOctober 1888, in Kabul, Kabul Vilayet, Emirate of Afghanistan§!\n§YBackground:§! §LThe brother of the late Amanullah Khan now sits upon a throne he never wanted. When his father Habibullah Khan was assassinated in 1919 whilst on a hunting trip, Inayatullah had foregone his claim to the throne in favour of his uncle, Nasrullah Khan, who would only hold power for a week before abdicating in favour of Habibullah's third son Amanullah Khan after it became clear that the ambitious conspirator was preparing to take the throne anyway. All the same as Nasrullah's takeover, Inayatullah had no intention to contest Amanullah's coronation either, appraising the throne as an inevitable death sentence he did not want to subject himself to.\n\nAvoidance of the throne aside, Inayatullah remained involved in politics during the reigns of his father and younger brother, and would enjoy dressing in extravagant Western-style suits as he lived a comfortable life under the auspices of Amanullah. He would not imagine the carnage that would ensue after Amanullah's 1938 tour in Europe and the subsequent burning of Darulaman and death of the Crown Prince. Laying low as Mohammad Nadir Shah proclaimed himself King of Afghanistan in an effort to usurp the throne, Inayatullah would see his brother retake the country and at that point had believed the troubles were over.\n\nAmanullah's tactical pivot to the right in an effort to rebuild his image with conservatives would lead to much trifling among the Reformist establishment that he had cultivated up to that point. The impending showdown would not come to pass quite as anyone had expected, as Amanullah was shot dead by an unknown assailant within the palace. Awoken from his slumber to learn of his brother's death, Inayatullah was rushed to his coronation despite rumours that he had been involved in a conspiracy by the Reformists to take the throne from his brother. Now, as he grants amnesty to the modernisers that Amanullah had already begun to scapegoat, he intends to take a backseat for the remainder of his time as King, reforming Afghanistan into a true constitutional monarchy where the running of the nation is relegated to people who have the ambition to lead.§!"
  AFG_inayatullah_khan_advisor_desc:9 "§YBorn:§! §LOctober 1888, in Kabul, Kabul Vilayet, Emirate of Afghanistan§!\n§YBackground:§! §LFor many years Inayatullah Khan has been in the shadow of his brother Amanullah, yet it is a position in which he is comfortable. When his father Habibullah Khan was assassinated in 1919 whilst on a hunting trip, Inayatullah was expected by many to take the throne. Instead he surrendered his claim to the throne in favour of his uncle, Nasrullah Khan, who however would only hold power for a week before abdicating after a coup by Habibullah's third son Amanullah Khan. All the same as Nasrullah's takeover, Inayatullah had no intention to contest Amanullah's coronation either, appraising the throne as an inevitable death sentence he did not want to subject himself to.\n\nAvoidance of the throne aside, Inayatullah has not shied away from politics, and has become quite a part of the nation's liberal elite. He has also similarly not shied away from having a strong public image, enjoying to dress in extravagant Western-style suits, and promoting their adoption alongside his brother. Although such excess has its detractors, prince Inayatullah's level headed nature and idealism has left many to wonder how Afghanistan may have looked if he hadn't declined the crown.§!"
  AFG_mohammad_ghobar: "Ghulam Mohammad Ghobar"
- AFG_mohammad_ghobar_leader_desc:9 "§YBorn:§! §L1897, in Kabul, Kabul Vilayet, Emirate of Afghanistan§!\n§YBackground:§! §LA young Ghulam Mohammad Ghobar spent much of his time not in his birthplace of Kabul, but in the southern regions of Kandahar and Herat where his native language of Persian was spoken. Growing up with a fiercely intellectually curious mind, with the support of his family Ghobar entered the literary field and soon became an accomplished poet and writer. An initial support of Amanullah's fervent modernism, Ghobar served as chief of police in Kabul from 1920-1921 and as editor of the Afghan Star newspaper at the same time. A few years later, he entered the diplomatic service, all the while promoting translinguistic and transethnic Afghan unity.\n\nThe period of enlightenment that sustained Ghobar's good graces with the government ended towards the end of the decade, as Amanullah Khan began to further involve business magnates and monopolies in his government. His dissidence against this course of action earned him the enmity of the King and enduring a subsequent stint in prison, after which he was subject to continual persecution. Despite this, he would remain involved in several literary societies and through his political journalism espouse social-democratic views.\n\nHaving witnessed his homeland tear itself apart, from Purdil Khan to Nadir Shah and Amanullah Khan to Mohammad Gul Khan Momand; his distress would see relief when Abdur Rahim Popalzai would personally contact him to serve as President of a socialist republic, aiming to moderate its public image. Dutifully accepting the obligation to restore stability to Afghanistan under the auspices of progress, he has been more than willing to accept Popalzai's radical agenda, wishing to put the nation and its people first despite ideological disagreements.§!"
+ AFG_mohammad_ghobar_leader_desc:9 "§YBorn:§! §L1897, in Kabul, Kabul Vilayet, Emirate of Afghanistan§!\n§YBackground:§! §LA young Ghulam Mohammad Ghobar spent much of his time not in his birthplace of Kabul, but in the southern regions of Kandahar and Herat where his native language of Persian was spoken. Growing up with a fiercely intellectually curious mind, with the support of his family Ghobar entered the literary field and soon became an accomplished poet and writer. An initial supporter of Amanullah's fervent modernism, Ghobar served as chief of police in Kabul from 1920-1921 and as editor of the Afghan Star newspaper at the same time. A few years later, he entered the diplomatic service, all the while promoting translinguistic and transethnic Afghan unity.\n\nThe period of enlightenment that sustained Ghobar's good graces with the government ended towards the end of the decade, as Amanullah Khan began to further involve business magnates and monopolies in his government. His dissidence against this course of action earned him the enmity of the King and enduring a subsequent stint in prison, after which he was subject to continual persecution. Despite this, he would remain involved in several literary societies and through his political journalism espouse social-democratic views.\n\nHaving witnessed his homeland tear itself apart, from Purdil Khan to Nadir Shah and Amanullah Khan to Mohammad Gul Khan Momand; his distress would see relief when Abdur Rahim Popalzai would personally contact him to serve as President of a socialist republic, aiming to moderate its public image. Dutifully accepting the obligation to restore stability to Afghanistan under the auspices of progress, he has been more than willing to accept Popalzai's radical agenda, wishing to put the nation and its people first despite ideological disagreements.§!"
  AFG_abdul_hai_habibi:9 "Abdul Hai Habibi"
  AFG_abdul_hai_habibi_leader_desc:9 "§YBorn:§! §L1910, in Kandahar, Kandahar Vilayet, Emirate of Afghanistan§!\n§YBackground:§! §LBorn to an enslaved Hazara mother and a Kakar Pashtun father, Habibi's early life was fraught with troubles. Despite the early death of his father during his childhood, Habibi diligently studied at the mosques of Kandahar and attended schooling at the Shalamar Primary School at age 11. Four years later, he graduated and became a teacher in the same school at the young age of 15. Continuing his studies, he spent much of the 20s learning Mathematics, Islamic Philosophy, Journalism and the discipline of History. In 1927 he became deputy editor of the Toloo-e Afghan newspaper and later the chief editor in 1931.\n\nHis political thought would evolve into a blend of Western-style Liberalism and Pashtun Nationalism, becoming one of the primary intellectual figures associated with Amanullah Khan's Reformist allies. With the political landscape in Afghanistan entering flux as the 1930s progressed, Habibi formed the Tehrik-i-Naujawanan Baidar (Movement of Enlightened Youth), a political party which shall serve as the vehicle of Habibi's political thought. Now that he has found himself in a position of political power, it is expected that he will feverishly pursue his agenda in an effort to pull Afghanistan into the modern age alongside other contemporary nation-states.§!"
  AFG_abdul_hai_habibi_advisor_desc:9 "§YBorn:§! §L1910, in Kandahar, Kandahar Vilayet, Emirate of Afghanistan§!\n§YBackground:§! §LBorn to an enslaved Hazara mother and a Kakar Pashtun father, Habibi's early life was fraught with troubles. Despite the early death of his father during his childhood, Habibi diligently studied at the mosques of Kandahar and attended schooling at the Shalamar Primary School at age 11. Four years later, he graduated and became a teacher in the same school at the young age of 15. Continuing his studies, he spent much of the 20s learning Mathematics, Islamic Philosophy, Journalism and the discipline of History. In 1927 he became deputy editor of the Toloo-e Afghan newspaper and later the chief editor in 1931.\n\nHis political thought would evolve into a blend of Western-style Liberalism and Pashtun Nationalism, becoming one of the primary intellectual figures associated with Amanullah Khan's Reformist allies. Aiming to find himself in government, he hopes to fervently push his agenda in an effort to pull Afghanistan into the modern age alongside other contemporary nation-states.§!"

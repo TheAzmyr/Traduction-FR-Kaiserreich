@@ -171,9 +171,15 @@
  line_battalion_tt:9 "\n£indent £$ICON$ §Y$COUNT$ $NAME$§! bataillons de ligne"
  support_battalion_tt:9 "\n£indent £$ICON$ §Y$NAME$§!"
 
+ string_concatenation:9 "$ONE$$SEPARATOR$$TWO$"
  tooltip_indented_list:9 "\n£indent $ITEM$$NEXT_ITEM$"
 
- tooltip_triggers_with_header:9 "$HEADER$$TRIGGERS$"
+ tooltip_trigger_header:9 "$HEADER$:"
+ tooltip_triggers_with_header:9 "$HEADER$: $TRIGGERS$"
+ tooltip_indented_trigger:9 "\n$INDENT$ $ITEM$$NEXT_ITEM$"
+ single_indent:9 "£indent"
+ double_indent:9 "£indent £indent"
+ triple_indent:9 "£indent £indent £indent"
 
  tooltip_at_least_one_of:9 "Au moins un des $ITEMS$ :"
  tooltip_items_comma:9 "$ITEM|Y$, $NEXT_ITEM$"
